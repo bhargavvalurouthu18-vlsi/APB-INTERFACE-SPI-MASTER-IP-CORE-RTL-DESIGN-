@@ -23,3 +23,4 @@ The design is implemented using multiple Verilog modules integrated through a to
 - **Verilog HDL:** RTL design.
 - **Notepad++:** RTL code development.
 - **ModelSim:** Simulation and functional verification.
+
