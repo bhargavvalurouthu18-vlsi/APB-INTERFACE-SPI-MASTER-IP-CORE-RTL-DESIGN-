@@ -6,12 +6,6 @@ This project focuses on the RTL design and implementation of an SPI Master IP Co
 
 The APB3 interface allows a processor to configure and control the SPI Master through memory-mapped registers. The SPI Master handles serial data transmission and reception with external SPI peripherals.
 
-The design follows a modular architecture in which multiple Verilog modules are integrated through a top-level IP core.
-
-This is a conceptual architecture diagram based on the architecture we discussed.
-
-
-
 ## 2. Project Features
 
 - APB3 slave interface.
