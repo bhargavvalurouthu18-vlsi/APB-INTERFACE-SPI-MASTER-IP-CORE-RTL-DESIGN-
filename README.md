@@ -17,8 +17,10 @@ flowchart TD
     F --> I[SPI Peripheral]
     G <--> I
     H --> I
-    
-```2. Project Features
+        H --> I
+```
+
+## 2. Project Features
 
 - APB3 slave interface.
 - SPI Master implementation.
