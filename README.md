@@ -5,6 +5,18 @@
 This project focuses on the RTL design and implementation of an SPI Master IP Core integrated with an AMBA APB3 slave interface using Verilog HDL.
 
 The APB3 interface allows a processor to configure and control the SPI Master through memory-mapped registers. The SPI Master handles serial data transmission and reception with external SPI peripherals.
+```mermaid
+flowchart TD
+    A[Processor] --> B[AXI / AHB Bus]
+    B --> C[AXI-to-APB Bridge]
+    C --> D[APB3 Slave Interface]
+    D --> E[APB SPI Controller]
+    E --> F[Serial Clock Generator]
+    E --> G[SPI Shift Register]
+    E --> H[Slave Select Control]
+    F --> I[SPI Peripheral]
+    G <--> I
+    H --> I
 
 ## 2. Project Features
 
