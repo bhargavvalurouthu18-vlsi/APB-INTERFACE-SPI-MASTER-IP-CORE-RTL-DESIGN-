@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/project/SIM/serial_clk
+vspi_shift_reg
+Z0 !s110 1791287885
+!i10b 1
+!s100 X9^M2MVR?D4AUIWDS59kB0
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I`h2k2<2B7XSPLd=NzQ?Nc2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dD:/project/SIM/spi_shift_reg
+w1791287074
+8D:/project/RTL/spi_shift_reg.v
+FD:/project/RTL/spi_shift_reg.v
+!i122 115
+L0 1 209
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1791287885.000000
+!s107 D:/project/RTL/spi_shift_reg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/spi_shift_reg.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vspi_shift_reg_tb
+R0
+!i10b 1
+!s100 fP0HFLz:nFGGZ3Yc9zd8V1
+R1
+IHOH`HPdX_AjW;cgD2CJzW0
+R2
+R3
+w1791287875
+8D:/project/TB/spi_shift_reg_tb.v
+FD:/project/TB/spi_shift_reg_tb.v
+!i122 116
+L0 1 256
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/project/TB/spi_shift_reg_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/TB/spi_shift_reg_tb.v|
+!i113 1
+R6
+R7

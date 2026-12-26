@@ -1,0 +1,15 @@
+D:/project/RTL/serial_clk.v {1 {vlog -work work -stats=none D:/project/RTL/serial_clk.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module serial_clk
+
+Top level modules:
+	serial_clk
+
+} {} {}} D:/project/TB/serial_clk_tb.v {1 {vlog -work work -stats=none D:/project/TB/serial_clk_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module serial_clk_tb
+
+Top level modules:
+	serial_clk_tb
+
+} {} {}}

@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vapb_slave_interface
+Z0 !s110 1791799638
+!i10b 1
+!s100 Jbne0fZhLAhO8P<J0C`Bi3
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IES=oRjRd^^f@c@_JJFdl03
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dD:/project/SIM/apb_slave_interface
+w1791799281
+8D:/project/RTL/apb_slave_interface.v
+FD:/project/RTL/apb_slave_interface.v
+!i122 3
+L0 1 251
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1791799637.000000
+!s107 D:/project/RTL/apb_slave_interface.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/apb_slave_interface.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vapb_slave_interface_tb
+R0
+!i10b 1
+!s100 2UgJ5oVFUWGG=DjKnB]V?1
+R1
+I:9_lz677SQMl9o<flh4S03
+R2
+R3
+w1791541306
+8D:/project/TB/apb_slave_interface_tb.v
+FD:/project/TB/apb_slave_interface_tb.v
+!i122 4
+L0 1 128
+R4
+r1
+!s85 0
+31
+!s108 1791799638.000000
+!s107 D:/project/TB/apb_slave_interface_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/TB/apb_slave_interface_tb.v|
+!i113 1
+R5
+R6
+vspi_slave_control_select
+Z7 !s110 1791803965
+!i10b 1
+!s100 ?M6k]3N0h^7_<8`H:dg6@3
+R1
+ISh_LU[QL<LoVP>WmeIRei1
+R2
+R3
+w1791803947
+8D:/project/RTL/spi_slave_control_select.v
+FD:/project/RTL/spi_slave_control_select.v
+!i122 23
+L0 1 65
+R4
+r1
+!s85 0
+31
+Z8 !s108 1791803965.000000
+!s107 D:/project/RTL/spi_slave_control_select.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/spi_slave_control_select.v|
+!i113 1
+R5
+R6
+vspi_slave_control_select_tb
+R7
+!i10b 1
+!s100 L1V`bbT0oNlYl9IIzlP[G3
+R1
+Ij4ZDgn1oW1ifWCCzg19M[0
+R2
+R3
+w1791801896
+8D:/project/TB/spi_slave_control_select_tb.v
+FD:/project/TB/spi_slave_control_select_tb.v
+!i122 24
+L0 1 61
+R4
+r1
+!s85 0
+31
+R8
+!s107 D:/project/TB/spi_slave_control_select_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/TB/spi_slave_control_select_tb.v|
+!i113 1
+R5
+R6

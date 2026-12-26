@@ -1,0 +1,15 @@
+D:/project/RTL/spi_shift_reg.v {1 {vlog -work work -stats=none D:/project/RTL/spi_shift_reg.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module spi_shift_reg
+
+Top level modules:
+	spi_shift_reg
+
+} {} {}} D:/project/TB/spi_shift_reg_tb.v {1 {vlog -work work -stats=none D:/project/TB/spi_shift_reg_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module spi_shift_reg_tb
+
+Top level modules:
+	spi_shift_reg_tb
+
+} {} {}}

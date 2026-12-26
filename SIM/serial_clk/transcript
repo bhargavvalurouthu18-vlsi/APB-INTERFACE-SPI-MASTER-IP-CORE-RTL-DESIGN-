@@ -1,0 +1,24 @@
+# Compile of serial_clk.v was successful.
+# Compile of serial_clk_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.serial_clk_tb
+# vsim -gui work.serial_clk_tb 
+# Start time: 15:38:39 on Oct 08,2026
+# Loading work.serial_clk_tb
+# Loading work.serial_clk
+add wave -r /*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: bobby  Hostname: BOBBY  ProcessID: 6536
+#           Attempting to use alternate WLF file "./wlft6dsxnq".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft6dsxnq
+run
+# ** Note: $finish    : D:/project/TB/serial_clk_tb.v(52)
+#    Time: 40 ps  Iteration: 1  Instance: /serial_clk_tb
+# 1
+# Break in Module serial_clk_tb at D:/project/TB/serial_clk_tb.v line 52
+run
+quit -sim
+# End time: 15:40:01 on Oct 08,2026, Elapsed time: 0:01:22
+# Errors: 0, Warnings: 4
+project open D:/project/SIM/apb_slave/apb_slave

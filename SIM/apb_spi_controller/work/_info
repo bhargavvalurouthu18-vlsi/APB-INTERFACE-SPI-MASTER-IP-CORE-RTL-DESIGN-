@@ -1,0 +1,172 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/project/SIM/apb_slave_interface
+vapb_slave_interface
+Z0 !s110 1796310868
+!i10b 1
+!s100 Jbne0fZhLAhO8P<J0C`Bi3
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IES=oRjRd^^f@c@_JJFdl03
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dD:/project/SIM/apb_spi_controller
+w1791881127
+8D:/project/RTL/apb_slave_interface.v
+FD:/project/RTL/apb_slave_interface.v
+!i122 83
+L0 1 251
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1796310868.000000
+!s107 D:/project/RTL/apb_slave_interface.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/apb_slave_interface.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vapb_spi_controller
+R0
+!i10b 1
+!s100 Pk;Y3D^z62Hd?TS<WcBUj2
+R1
+I5e2dA4WF>llBaVPZhnaLY1
+R2
+R3
+w1794048227
+8D:/project/RTL/apb_spi_controller.v
+FD:/project/RTL/apb_spi_controller.v
+!i122 84
+L0 1 29
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/project/RTL/apb_spi_controller.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/apb_spi_controller.v|
+!i113 1
+R6
+R7
+vapb_spi_controller_tb
+Z8 !s110 1796310869
+!i10b 1
+!s100 DI[0cXFO>9@SMgCV@fUO42
+R1
+IcRAlTg>h0SC]mhmz`bbzh0
+R2
+R3
+w1791817004
+8D:/project/TB/apb_spi_controller_tb.v
+FD:/project/TB/apb_spi_controller_tb.v
+!i122 88
+L0 1 95
+R4
+r1
+!s85 0
+31
+Z9 !s108 1796310869.000000
+!s107 D:/project/TB/apb_spi_controller_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/TB/apb_spi_controller_tb.v|
+!i113 1
+R6
+R7
+vserial_clk
+R0
+!i10b 1
+!s100 kDz6KOVRlf]h>lhb@ElEC2
+R1
+IBFO^gl=XZmnW0TL1Ro4Nb2
+R2
+R3
+w1791817628
+8D:/project/RTL/serial_clk.v
+FD:/project/RTL/serial_clk.v
+!i122 85
+L0 1 138
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/project/RTL/serial_clk.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/serial_clk.v|
+!i113 1
+R6
+R7
+vspi_shift_reg
+R8
+!i10b 1
+!s100 hG97<RAa3aG7zZg:l_mPz3
+R1
+I5lc3TjEKckFUR41NkO]mK0
+R2
+R3
+w1794048209
+Z10 8D:/project/RTL/spi_shift_reg.v
+Z11 FD:/project/RTL/spi_shift_reg.v
+!i122 86
+Z12 L0 1 225
+R4
+r1
+!s85 0
+31
+R5
+Z13 !s107 D:/project/RTL/spi_shift_reg.v|
+Z14 !s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/spi_shift_reg.v|
+!i113 1
+R6
+R7
+vspi_shift_register
+!s110 1791882124
+!i10b 1
+!s100 `]gk?b9zFNh_7==SoVoTh3
+R1
+Iz:VP<ZXM]o1G:hd0<mdhZ0
+R2
+R3
+w1791829535
+R10
+R11
+!i122 80
+R12
+R4
+r1
+!s85 0
+31
+!s108 1791882124.000000
+R13
+R14
+!i113 1
+R6
+R7
+vspi_slave_control_select
+R8
+!i10b 1
+!s100 X];7H;;UniaP4`8EiOU8D3
+R1
+IjLagoFeYb?PngZ?4HO:F_2
+R2
+R3
+w1791818412
+8D:/project/RTL/spi_slave_control_select.v
+FD:/project/RTL/spi_slave_control_select.v
+!i122 87
+L0 1 72
+R4
+r1
+!s85 0
+31
+R9
+!s107 D:/project/RTL/spi_slave_control_select.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:/project/RTL/spi_slave_control_select.v|
+!i113 1
+R6
+R7

@@ -1,0 +1,188 @@
+module spi_shift_reg(
+	input pclk,
+	input preset_n,
+	input ss_i,
+	input send_data_i,
+	input lsbfe_i,
+	input cpha_i,
+	input cpol_i,
+	input miso_receive_sclk_i,
+	input miso_receive_sclk0_i,
+	input mosi_send_sclk_i,
+	input mosi_send_sclk0_i,
+	input [7:0] data_mosi_i,
+	input miso_i,
+	input receive_data_i,
+	output reg mosi_o,
+	output [7:0] data_miso_o);
+	
+	reg [7:0] temp_reg;
+	reg [7:0] shift_reg;
+	reg[2:0] count ,count1;
+	reg[2:0] count2, count3;
+	
+	assign data_miso_o = receive_data_i ? temp_reg : 8'h0;  ////// data is shifted from (data is stored in temp serially) temp_reg to data_miso_o parallel 
+	
+	always@(posedge pclk or negedge preset_n)
+		begin
+		
+			if(!preset_n)
+				shift_reg <= 8'b0;
+			else if (send_data_i )
+				shift_reg <= data_mosi_i;
+			else 
+				shift_reg <= shift_reg;
+		end
+	
+	
+	always@(posedge pclk or negedge preset_n)
+		begin
+			if(!preset_n)
+				begin
+					mosi_o <= 1'b0;
+					count <= 0;
+					count1 <= 3'd7;
+				end
+			else 
+				begin
+					if (!ss_i)
+						begin
+							if(cpha_i = cpha_i)
+								begin
+									if(lsbfe_i)
+										begin
+											if(count <= 3'd7)
+												begin
+													if(mosi_send_sclk_i)
+														begin
+															count <= count + 1'b1;
+															mosi_o <= shift_reg[count];
+														end
+												end
+											else
+												count <= 3'b000;
+										end
+									else
+										begin
+											if(count1 <= 3'd0)
+												begin
+													if(mosi_send_sclk_i)
+														begin
+															count1 <= count1 - 1'b1;
+															mosi_o <= shift_reg[count];
+														end
+												end
+											else
+												count1 <= 3'b000;
+										end
+								end
+							else if (cpol_i != cpha_i)
+								begin
+									if(lsbfe_i)
+										begin
+											if(count <= 3'd7)
+												begin
+													if(mosi_send_sclk0_i)
+														begin
+															count <= count + 1'b1;
+															mosi_o <= shift_reg[count];
+														end
+												end
+											else
+												count <= 3'b000;
+										end
+									else
+										begin
+											if(count1 <= 3'd0)
+												begin
+													if(mosi_send_sclk0_i)
+														begin
+															count1 <= count1 - 1'b1;
+															mosi_o <= shift_reg[count];
+														end
+												end
+											else
+												count1 <= 3'b000;
+										end
+
+								end
+						end
+					
+				end
+		end
+	always@(posedge pclk or negedge preset_n)
+		begin
+			if(!preset_n)
+				begin
+					temp_reg <= 1'b0;
+					count2 <= 0;
+					count3<= 3'd7;
+				end
+			else 
+				begin
+					if (!ss_i)
+						begin
+							if(cpha_i == cpha_i)
+								begin
+									if(lsbfe_i)
+										begin
+											if(count <= 3'd7)
+												begin
+													if(miso_receive_sclk_i)
+														begin
+															count2 <= count2 + 1'b1;
+															temp_reg[count2] <= miso_i; 
+														end
+												end
+											else
+												count2 <= 3'b000;
+										end
+									else
+										begin
+											if(count3 <= 3'd0)
+												begin
+													if(miso_receive_sclk_i)
+														begin
+															count3 <= count3 - 1'b1;
+															temp_reg[count2] <= miso_i;
+														end
+												end
+											else
+												count3 <= 3'b000;
+										end
+								end
+							else if (cpol_i != cpha_i)
+								begin
+									if(lsbfe_i)
+										begin
+											if(count2 <= 3'd7)
+												begin
+													if(miso_receive_sclk0_i)
+														begin
+															count2 <= count2 + 1'b1;
+															temp_reg[count2] <= miso_i;
+														end
+												end
+											else
+												count2 <= 3'b000;
+										end
+									else
+										begin
+											if(count3 <= 3'd0)
+												begin
+													if(miso_receive_sclk0_i)
+														begin
+															count3 <= count3 - 1'b1;
+															temp_reg[count2] <= miso_i;
+														end
+												end
+											else
+												count3 <= 3'b000;
+										end
+
+								end
+						end
+					
+				end
+		end			
+endmodule
