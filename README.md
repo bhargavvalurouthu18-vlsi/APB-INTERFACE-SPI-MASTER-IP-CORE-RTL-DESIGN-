@@ -8,6 +8,10 @@ The APB3 interface allows a processor to configure and control the SPI Master th
 
 The design follows a modular architecture in which multiple Verilog modules are integrated through a top-level IP core.
 
+This is a conceptual architecture diagram based on the architecture we discussed.
+
+
+
 ## 2. Project Features
 
 - APB3 slave interface.
